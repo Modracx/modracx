@@ -38,7 +38,7 @@
 <path fill="#2433d1" d="M618.0 216v-17.7q0 -4 4 -4h16q4 0 4 4v17.7z"/>
 <text x="630" y="187.317" font-size="13" fill="#121212" text-anchor="middle">32</text>
 <text x="630" y="235" font-size="13" fill="#52524c" text-anchor="middle">Nov</text>
-<path fill="#2433d1" d="M678.0 216v-33.9q0 -4 4 -4h16q4 0 4 4v33.9z"/>
-<text x="690" y="171.055" font-size="13" fill="#121212" text-anchor="middle">56</text>
+<path fill="#2433d1" d="M678.0 216v-36.0q0 -4 4 -4h16q4 0 4 4v36.0z"/>
+<text x="690" y="169.022" font-size="13" fill="#121212" text-anchor="middle">59</text>
 <text x="690" y="235" font-size="13" fill="#52524c" text-anchor="middle">Dec</text>
 </svg>
