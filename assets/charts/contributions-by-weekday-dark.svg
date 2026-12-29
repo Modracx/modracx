@@ -5,8 +5,8 @@
 <text class="d" x="0" y="32" font-size="23" fill="#e6e6e1" text-anchor="start">Contributions by weekday</text>
 <text x="0" y="53" font-size="13" fill="#a6a69f" text-anchor="start">Last 12 months</text>
 <path d="M0 216.5L350 216.5" stroke="#3a3a37"/>
-<path fill="#7f8af0" d="M13.0 216v-55.7q0 -4 4 -4h16q4 0 4 4v55.7z"/>
-<text x="25" y="149.325" font-size="13" fill="#e6e6e1" text-anchor="middle">77</text>
+<path fill="#7f8af0" d="M13.0 216v-66.5q0 -4 4 -4h16q4 0 4 4v66.5z"/>
+<text x="25" y="138.475" font-size="13" fill="#e6e6e1" text-anchor="middle">91</text>
 <text x="25" y="235" font-size="13" fill="#a6a69f" text-anchor="middle">Mon</text>
 <path fill="#7f8af0" d="M63.0 216v-60.3q0 -4 4 -4h16q4 0 4 4v60.3z"/>
 <text x="75" y="144.675" font-size="13" fill="#e6e6e1" text-anchor="middle">83</text>
