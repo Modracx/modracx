@@ -6,54 +6,52 @@
 <text x="0" y="53" font-size="13" fill="#a6a69f" text-anchor="start">The 12 most recently updated. Hollow dot: created. Solid dot: latest push</text>
 <path d="M200 90L200 372" stroke="#3a3a37"/>
 <text x="200" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Nov 2025</text>
-<path d="M273.835 90L273.835 372" stroke="#3a3a37"/>
-<text x="273.835" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Jan 2026</text>
-<path d="M345.248 90L345.248 372" stroke="#3a3a37"/>
-<text x="345.248" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Mar 2026</text>
-<path d="M419.083 90L419.083 372" stroke="#3a3a37"/>
-<text x="419.083" y="83" font-size="12" fill="#a6a69f" text-anchor="start">May 2026</text>
-<path d="M492.917 90L492.917 372" stroke="#3a3a37"/>
-<text x="492.917" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Jul 2026</text>
-<path d="M567.962 90L567.962 372" stroke="#3a3a37"/>
-<text x="567.962" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Sep 2026</text>
-<path d="M641.797 90L641.797 372" stroke="#3a3a37"/>
-<text x="641.797" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Nov 2026</text>
+<path d="M273.66 90L273.66 372" stroke="#3a3a37"/>
+<text x="273.66" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Jan 2026</text>
+<path d="M344.906 90L344.906 372" stroke="#3a3a37"/>
+<text x="344.906" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Mar 2026</text>
+<path d="M418.566 90L418.566 372" stroke="#3a3a37"/>
+<text x="418.566" y="83" font-size="12" fill="#a6a69f" text-anchor="start">May 2026</text>
+<path d="M492.226 90L492.226 372" stroke="#3a3a37"/>
+<text x="492.226" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Jul 2026</text>
+<path d="M567.094 90L567.094 372" stroke="#3a3a37"/>
+<text x="567.094" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Sep 2026</text>
+<path d="M640.755 90L640.755 372" stroke="#3a3a37"/>
+<text x="640.755" y="83" font-size="12" fill="#a6a69f" text-anchor="start">Nov 2026</text>
 <text x="0" y="112" font-size="13" fill="#e6e6e1" text-anchor="start">Dabiro</text>
-<path d="M236.7 107H670.8" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="232.7" cy="107" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="670.8" cy="107" r="5" fill="#7f8af0"/>
+<path d="M236.6 107H669.7" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="232.6" cy="107" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="669.7" cy="107" r="5" fill="#7f8af0"/>
 <text x="0" y="135" font-size="13" fill="#e6e6e1" text-anchor="start">fabricjs-textangle-object</text>
-<path d="M447.3 130H535.3" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="443.3" cy="130" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="535.3" cy="130" r="5" fill="#7f8af0"/>
+<path d="M446.7 130H534.5" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="442.7" cy="130" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="534.5" cy="130" r="5" fill="#7f8af0"/>
 <text x="0" y="158" font-size="13" fill="#e6e6e1" text-anchor="start">fabricjs-textarch-object</text>
-<path d="M447.3 153H535.3" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="443.3" cy="153" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="535.3" cy="153" r="5" fill="#7f8af0"/>
+<path d="M446.7 153H534.5" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="442.7" cy="153" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="534.5" cy="153" r="5" fill="#7f8af0"/>
 <text x="0" y="181" font-size="13" fill="#e6e6e1" text-anchor="start">fabricjs-textflag-object</text>
-<path d="M447.3 176H535.3" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="443.3" cy="176" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="535.3" cy="176" r="5" fill="#7f8af0"/>
-<text x="0" y="204" font-size="13" fill="#e6e6e1" text-anchor="start">fabricjs-textfreeform-object</text>
-<path d="M447.3 199H535.3" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="443.3" cy="199" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="535.3" cy="199" r="5" fill="#7f8af0"/>
-<text x="0" y="227" font-size="13" fill="#e6e6e1" text-anchor="start">iron-discipline</text>
-<path d="M527.2 222H592.2" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="523.2" cy="222" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="592.2" cy="222" r="5" fill="#7f8af0"/>
-<text x="0" y="250" font-size="13" fill="#e6e6e1" text-anchor="start">gallery-js</text>
-<circle cx="542.5" cy="245" r="5" fill="#7f8af0"/>
-<text x="0" y="273" font-size="13" fill="#e6e6e1" text-anchor="start">marquee-js</text>
-<circle cx="542.5" cy="268" r="5" fill="#7f8af0"/>
-<text x="0" y="296" font-size="13" fill="#e6e6e1" text-anchor="start">slider-js</text>
-<circle cx="542.5" cy="291" r="5" fill="#7f8af0"/>
-<text x="0" y="319" font-size="13" fill="#e6e6e1" text-anchor="start">tooltip-js</text>
-<circle cx="542.5" cy="314" r="5" fill="#7f8af0"/>
-<text x="0" y="342" font-size="13" fill="#e6e6e1" text-anchor="start">endpoint-load-tester</text>
-<circle cx="578.9" cy="337" r="5" fill="#7f8af0"/>
-<text x="0" y="365" font-size="13" fill="#e6e6e1" text-anchor="start">Pascal</text>
-<path d="M584.1 360H662.4" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="580.1" cy="360" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
-<circle cx="662.4" cy="360" r="5" fill="#7f8af0"/>
+<path d="M446.7 176H534.5" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="442.7" cy="176" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="534.5" cy="176" r="5" fill="#7f8af0"/>
+<text x="0" y="204" font-size="13" fill="#e6e6e1" text-anchor="start">iron-discipline</text>
+<path d="M526.4 199H591.2" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="522.4" cy="199" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="591.2" cy="199" r="5" fill="#7f8af0"/>
+<text x="0" y="227" font-size="13" fill="#e6e6e1" text-anchor="start">gallery-js</text>
+<circle cx="541.7" cy="222" r="5" fill="#7f8af0"/>
+<text x="0" y="250" font-size="13" fill="#e6e6e1" text-anchor="start">marquee-js</text>
+<circle cx="541.7" cy="245" r="5" fill="#7f8af0"/>
+<text x="0" y="273" font-size="13" fill="#e6e6e1" text-anchor="start">slider-js</text>
+<circle cx="541.7" cy="268" r="5" fill="#7f8af0"/>
+<text x="0" y="296" font-size="13" fill="#e6e6e1" text-anchor="start">tooltip-js</text>
+<circle cx="541.7" cy="291" r="5" fill="#7f8af0"/>
+<text x="0" y="319" font-size="13" fill="#e6e6e1" text-anchor="start">endpoint-load-tester</text>
+<circle cx="578.0" cy="314" r="5" fill="#7f8af0"/>
+<text x="0" y="342" font-size="13" fill="#e6e6e1" text-anchor="start">Pascal</text>
+<path d="M583.2 337H661.3" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="579.2" cy="337" r="4" fill="none" stroke="#7f8af0" stroke-width="2"/>
+<circle cx="661.3" cy="337" r="5" fill="#7f8af0"/>
+<text x="0" y="365" font-size="13" fill="#e6e6e1" text-anchor="start">fabric-three-designer-demo</text>
+<circle cx="710.8" cy="360" r="5" fill="#7f8af0"/>
 </svg>
