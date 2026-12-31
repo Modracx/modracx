@@ -60,7 +60,7 @@
 <path fill="#2433d1" d="M641.9 372v-11.6q0 -4 4 -4h0.528302q4 0 4 4v11.6z"/>
 
 <path fill="#2433d1" d="M666.9 372v-3.8q0 -4 4 -4h0.528302q4 0 4 4v3.8z"/>
-<path fill="#2433d1" d="M679.5 372v-21.4q0 -4 4 -4h0.528302q4 0 4 4v21.4z"/>
+<path fill="#2433d1" d="M679.5 372v-24.3q0 -4 4 -4h0.528302q4 0 4 4v24.3z"/>
 </g>
 <path d="M28 372.5L692 372.5" stroke="#121212"/>
 <text x="28" y="396" font-size="13" fill="#52524c" text-anchor="start">My GitHub contributions, week by week, over the last year</text>
