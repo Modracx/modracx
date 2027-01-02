@@ -9,24 +9,24 @@
 <path fill="#2433d1" d="M81 74h216.0q4 0 4 4v5q0 4 -4 4h-216.0z"/>
 <text x="308" y="85" font-size="13" fill="#52524c" text-anchor="start">27%</text>
 <text x="0" y="106" font-size="13" fill="#121212" text-anchor="start">PHP</text>
-<path fill="#2433d1" d="M81 95h172.2q4 0 4 4v5q0 4 -4 4h-172.2z"/>
-<text x="264.16" y="106" font-size="13" fill="#52524c" text-anchor="start">21%</text>
+<path fill="#2433d1" d="M81 95h164.8q4 0 4 4v5q0 4 -4 4h-164.8z"/>
+<text x="256.845" y="106" font-size="13" fill="#52524c" text-anchor="start">21%</text>
 <text x="0" y="127" font-size="13" fill="#121212" text-anchor="start">TypeScript</text>
-<path fill="#2433d1" d="M81 116h141.5q4 0 4 4v5q0 4 -4 4h-141.5z"/>
-<text x="233.49" y="127" font-size="13" fill="#52524c" text-anchor="start">18%</text>
+<path fill="#2433d1" d="M81 116h135.4q4 0 4 4v5q0 4 -4 4h-135.4z"/>
+<text x="227.449" y="127" font-size="13" fill="#52524c" text-anchor="start">17%</text>
 <text x="0" y="148" font-size="13" fill="#121212" text-anchor="start">HTML</text>
-<path fill="#2433d1" d="M81 137h81.9q4 0 4 4v5q0 4 -4 4h-81.9z"/>
-<text x="173.865" y="148" font-size="13" fill="#52524c" text-anchor="start">10%</text>
+<path fill="#2433d1" d="M81 137h77.7q4 0 4 4v5q0 4 -4 4h-77.7z"/>
+<text x="169.744" y="148" font-size="13" fill="#52524c" text-anchor="start">10%</text>
 <text x="0" y="169" font-size="13" fill="#121212" text-anchor="start">Go</text>
-<path fill="#2433d1" d="M81 158h68.9q4 0 4 4v5q0 4 -4 4h-68.9z"/>
-<text x="160.912" y="169" font-size="13" fill="#52524c" text-anchor="start">9%</text>
+<path fill="#2433d1" d="M81 158h65.9q4 0 4 4v5q0 4 -4 4h-65.9z"/>
+<text x="157.884" y="169" font-size="13" fill="#52524c" text-anchor="start">9%</text>
 <text x="0" y="190" font-size="13" fill="#121212" text-anchor="start">Liquid</text>
-<path fill="#2433d1" d="M81 179h46.3q4 0 4 4v5q0 4 -4 4h-46.3z"/>
-<text x="138.343" y="190" font-size="13" fill="#52524c" text-anchor="start">6%</text>
+<path fill="#2433d1" d="M81 179h44.3q4 0 4 4v5q0 4 -4 4h-44.3z"/>
+<text x="136.253" y="190" font-size="13" fill="#52524c" text-anchor="start">6%</text>
 <text x="0" y="211" font-size="13" fill="#121212" text-anchor="start">CSS</text>
-<path fill="#2433d1" d="M81 200h32.0q4 0 4 4v5q0 4 -4 4h-32.0z"/>
-<text x="124.01" y="211" font-size="13" fill="#52524c" text-anchor="start">4%</text>
+<path fill="#2433d1" d="M81 200h30.5q4 0 4 4v5q0 4 -4 4h-30.5z"/>
+<text x="122.514" y="211" font-size="13" fill="#52524c" text-anchor="start">4%</text>
 <text x="0" y="232" font-size="13" fill="#121212" text-anchor="start">Other</text>
-<path fill="#2433d1" d="M81 221h37.4q4 0 4 4v5q0 4 -4 4h-37.4z"/>
-<text x="129.374" y="232" font-size="13" fill="#52524c" text-anchor="start">5%</text>
+<path fill="#2433d1" d="M81 221h35.7q4 0 4 4v5q0 4 -4 4h-35.7z"/>
+<text x="127.656" y="232" font-size="13" fill="#52524c" text-anchor="start">5%</text>
 </svg>

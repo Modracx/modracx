@@ -385,7 +385,8 @@
 <rect x="704.8" y="117.8" width="10.9" height="10.9" fill="#3d459c"/>
 <rect x="704.8" y="130.7" width="10.9" height="10.9" fill="#3d459c"/>
 <rect x="704.8" y="143.6" width="10.9" height="10.9" fill="#3d459c"/>
-<rect x="704.8" y="156.5" width="10.9" height="10.9" fill="#20242c"/>
+<rect x="704.8" y="156.5" width="10.9" height="10.9" fill="#3d459c"/>
+<rect x="704.8" y="169.4" width="10.9" height="10.9" fill="#20242c"/>
 <text x="0" y="114.9" font-size="12" fill="#a6a69f" text-anchor="start">Mon</text>
 <text x="0" y="140.7" font-size="12" fill="#a6a69f" text-anchor="start">Wed</text>
 <text x="0" y="166.5" font-size="12" fill="#a6a69f" text-anchor="start">Fri</text>
